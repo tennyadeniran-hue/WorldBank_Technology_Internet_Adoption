@@ -6,9 +6,6 @@ This project analyses global technology and internet adoption using the
 **World Bank World Development Indicators (WDI)** dataset from **2000 to
 2024**.
 
-The project was completed as the **Week 8 Data Analytics Capstone
-Project** for the AnalystLab Africa Data Analytics Internship.
-
 The analysis focuses on digital connectivity indicators and explores how
 internet adoption differs across countries, regions, and income groups.
 
